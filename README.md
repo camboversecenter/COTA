@@ -6,6 +6,8 @@ Nokor Pass is one pass for everyone in Cambodia. A visitor receives it at immigr
 
 The full design is in [`docs/SPEC.md`](docs/SPEC.md).
 
+**Research paper:** [Nokor Pass: Repeat Visits, Not Promotion](paper/) (October 2026 preprint).
+
 > **Prototype.** This repository runs on a local chain or Base Sepolia. Balances have no value. Several institutional roles are held by one operator key for convenience (see [Roles](#roles)). It is not ready for production.
 
 ## What is in the repository
